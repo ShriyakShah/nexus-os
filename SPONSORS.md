@@ -1,12 +1,12 @@
 ﻿# Sponsors
 
-PersonalJarvis is free and open source. Sponsorships pay for model credits,
+NEXUS is free and open source. Sponsorships pay for model credits,
 test machines and the time it takes to keep it that way.
 
 Sponsoring is a gift. It buys no early access, no priority support and no say
-over the roadmap â€” every user gets the same PersonalJarvis.
+over the roadmap â€” every user gets the same NEXUS.
 
-[Sponsor PersonalJarvis](https://github.com/sponsors/rubenluetke10-beep)
+[Sponsor NEXUS](https://github.com/sponsors/ShriyakShah)
 
 ## README sponsors
 
@@ -22,7 +22,7 @@ in one line at the very bottom of the README, for the Galaxy tier
   priority, no say over the roadmap.
 
 For a custom arrangement, start a thread in
-[Discussions](https://github.com/PersonalJarvis/PersonalJarvis/discussions)
+[Discussions](https://github.com/ShriyakShah/nexus-os/discussions)
 before sponsoring.
 
 ## Contact

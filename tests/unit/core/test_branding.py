@@ -42,13 +42,13 @@ _CURRENT_IDENTITY = {
     "LINUX_APP_NAME": "NEXUS",
     "LINUX_DESKTOP_ENTRY_FILE_NAME": "PersonalJarvis.desktop",
     "LINUX_WM_CLASS": "PersonalJarvis",
-    "DEFAULT_OFFICIAL_REPO_SLUG": "PersonalJarvis/PersonalJarvis",
+    "DEFAULT_OFFICIAL_REPO_SLUG": "ShriyakShah/nexus-os",
     "OFFICIAL_REPO_SLUG_ENV_VAR": "JARVIS_OFFICIAL_REPO_SLUG",
-    "OFFICIAL_REPO_SLUG": "PersonalJarvis/PersonalJarvis",
-    "OFFICIAL_REPO_URL": "https://github.com/PersonalJarvis/PersonalJarvis",
-    "OFFICIAL_REPO_GIT_URL": "https://github.com/PersonalJarvis/PersonalJarvis.git",
+    "OFFICIAL_REPO_SLUG": "ShriyakShah/nexus-os",
+    "OFFICIAL_REPO_URL": "https://github.com/ShriyakShah/nexus-os",
+    "OFFICIAL_REPO_GIT_URL": "https://github.com/ShriyakShah/nexus-os.git",
     "OFFICIAL_RELEASES_LATEST_API_URL": (
-        "https://api.github.com/repos/PersonalJarvis/PersonalJarvis/releases/latest"
+        "https://api.github.com/repos/ShriyakShah/nexus-os/releases/latest"
     ),
     "UPDATER_USER_AGENT": "NEXUS-Updater",
 }

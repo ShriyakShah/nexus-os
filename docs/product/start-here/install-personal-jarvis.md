@@ -1,7 +1,7 @@
 ﻿---
-title: "Install PersonalJarvis"
-slug: install-PersonalJarvis
-summary: "Install PersonalJarvis on a desktop or headless Linux host, choose an update path, and protect your data during repair."
+title: "Install NEXUS"
+slug: install-NEXUS
+summary: "Install NEXUS on a desktop or headless Linux host, choose an update path, and protect your data during repair."
 section: "Start here"
 section_order: 1
 order: 2
@@ -17,7 +17,7 @@ related: [first-run-setup, local-ai-providers, platform-support, troubleshooting
 
 The recommended one-line installer creates a **managed installation** in its
 own Python environment, adds a desktop launcher where supported, and opens the
-app. Managed desktop installs can receive published releases inside Jarvis.
+app. Managed desktop installs can receive published releases inside NEXUS.
 
 No artificial intelligence provider is required for installation. Connect an
 online provider or a compatible local model after the app opens.
@@ -35,7 +35,7 @@ The installer can offer to add Python or Git through a supported system package
 manager. The macOS desktop launcher also needs the Xcode Command Line Tools.
 When automatic setup is unavailable, the installer shows the manual next step.
 
-Node.js 18 or newer enables some Jarvis-Agent worker tools and integrations but
+Node.js 18 or newer enables some NEXUS-Agent worker tools and integrations but
 is optional. A graphics processor is also optional.
 
 > [!warning] Enter provider credentials only in **API Keys & Providers** inside
@@ -62,12 +62,12 @@ manual installs do not show the in-app update button.
 2. Run the official installer:
 
    ```powershell
-   irm https://raw.githubusercontent.com/PersonalJarvis/PersonalJarvis/main/install/install.ps1 | iex
+   irm https://raw.githubusercontent.com/ShriyakShah/nexus-os/main/install/install.ps1 | iex
    ```
 
 3. Approve any offer to add Python or Git. The installer checks again and
    continues in the same run.
-4. Keep PowerShell open until **PersonalJarvis is ready** appears. The app
+4. Keep PowerShell open until **NEXUS is ready** appears. The app
    opens and becomes available through Windows Search.
 
 ### macOS or Linux
@@ -77,10 +77,10 @@ manual installs do not show the in-app update button.
 
    ```bash
    # Desktop on macOS or Linux
-   curl -fsSL https://raw.githubusercontent.com/PersonalJarvis/PersonalJarvis/main/install/install.sh | bash
+   curl -fsSL https://raw.githubusercontent.com/ShriyakShah/nexus-os/main/install/install.sh | bash
 
    # Headless Linux
-   curl -fsSL https://raw.githubusercontent.com/PersonalJarvis/PersonalJarvis/main/install/install.sh | bash -s -- --headless
+   curl -fsSL https://raw.githubusercontent.com/ShriyakShah/nexus-os/main/install/install.sh | bash -s -- --headless
    ```
 
 3. Confirm the installation and review any prerequisite or Linux desktop-
@@ -89,8 +89,8 @@ manual installs do not show the in-app update button.
    application menu. Headless installs print a local browser address.
 
 > [!note] These commands download the current public installer. Review the
-> [Windows source](https://github.com/PersonalJarvis/PersonalJarvis/blob/main/install/install.ps1)
-> or [macOS and Linux source](https://github.com/PersonalJarvis/PersonalJarvis/blob/main/install/install.sh)
+> [Windows source](https://github.com/ShriyakShah/nexus-os/blob/main/install/install.ps1)
+> or [macOS and Linux source](https://github.com/ShriyakShah/nexus-os/blob/main/install/install.sh)
 > first if you want to inspect it.
 
 ## Install the Isolated PyPI Package
@@ -125,7 +125,7 @@ standard PyPI command above.
    works without microphone or desktop permissions.
 3. Finish onboarding, then open **API Keys**. The page title is **API Keys &
    Providers**. Connect only the services or local models you need.
-4. On macOS, grant permissions to **PersonalJarvis**, not Terminal or Python,
+4. On macOS, grant permissions to **NEXUS**, not Terminal or Python,
    so they remain attached to the registered app.
 
 Read [First-run setup](first-run-setup) for every choice or [Local AI
@@ -134,7 +134,7 @@ providers](local-ai-providers) to run a compatible model on your computer.
 ## Update or Repair an Installation
 
 Managed desktop installs show **Update available** for a newer **published
-GitHub Release**. The button stages that exact release and restarts Jarvis to
+GitHub Release**. The button stages that exact release and restarts NEXUS to
 refresh dependencies and desktop files. It never offers unpublished `main`
 changes. A failed post-restart installation rolls back and reports the result.
 

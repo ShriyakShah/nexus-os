@@ -15,31 +15,31 @@ tags: [permissions, macos, privacy, computer-use, safety, approvals]
 related: [first-run-setup, audio-and-wake-word, computer-use, privacy-and-local-data]
 ---
 
-PersonalJarvis asks macOS for a permission only when a feature that needs it is
+NEXUS asks macOS for a permission only when a feature that needs it is
 first used or switched on. Nothing is asked when the app starts or from a warning
 banner, and setup never needs a permission to continue; a switch you turn on during
 setup, such as the wake word, asks at that moment. No master permission unlocks your
 computer, accounts, and tool actions at once.
 
 On a Mac, the feature you start shows Apple's own dialog at that moment, and
-Jarvis draws nothing of its own around it. If you say no, only that feature
-stops. macOS does not ask a second time and says nothing afterwards, so Jarvis
+NEXUS draws nothing of its own around it. If you say no, only that feature
+stops. macOS does not ask a second time and says nothing afterwards, so NEXUS
 shows one short message with one button, and the button opens the right System
 Settings pane. There is no permissions page to maintain. Browser permissions,
-connected-account access, and Jarvis safety approvals remain separate.
+connected-account access, and NEXUS safety approvals remain separate.
 
 ## Before You Start
 
-- On macOS, use the installed **PersonalJarvis** app. The app from the installer
+- On macOS, use the installed **NEXUS** app. The app from the installer
   and the app from the downloaded disk image both count; each is its own app to
   macOS, with its own permissions. Do not grant access to Terminal, Python, or a
-  copied app bundle. If Jarvis was started from a terminal, it does not ask on
+  copied app bundle. If NEXUS was started from a terminal, it does not ask on
   its own: after something you started needs a permission, the message offers
-  **Ask macOS now**, and macOS records the answer for the app that started Jarvis
+  **Ask macOS now**, and macOS records the answer for the app that started NEXUS
   (the terminal), not for the installed app. A copy running outside Applications
   does the same, for that copy only.
 - Decide which features you need. Text chat requires none of these permissions.
-- Finish or stop active Jarvis-Agent missions first: **Quit and reopen** refuses to
+- Finish or stop active NEXUS-Agent missions first: **Quit and reopen** refuses to
   stop a running mission.
 - Enter credentials only in **API Keys & Providers** or the connection screen. A
   system permission prompt never needs an API key, password, token, or recovery code.

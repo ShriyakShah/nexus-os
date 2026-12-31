@@ -1,7 +1,7 @@
 ﻿---
-title: "Welcome to PersonalJarvis"
-slug: welcome-to-PersonalJarvis
-summary: "See how Jarvis turns your computer into an AI agent, what stays under your control, and where to begin."
+title: "Welcome to NEXUS"
+slug: welcome-to-NEXUS
+summary: "See how NEXUS turns your computer into an AI agent, what stays under your control, and where to begin."
 section: "Start here"
 section_order: 1
 order: 1
@@ -12,10 +12,10 @@ last_reviewed: 2026-07-30
 phase: "-"
 audience: end-user
 tags: [overview, getting-started, privacy, safety]
-related: [install-PersonalJarvis, desktop-app-tour, start-your-first-chat]
+related: [install-NEXUS, desktop-app-tour, start-your-first-chat]
 ---
 
-PersonalJarvis turns your computer into an AI agent. Give it a task in chat or
+NEXUS turns your computer into an AI agent. Give it a task in chat or
 by voice. It can use the desktop and browser on its host, call connected tools,
 delegate longer work to specialized agents, and return results in one workspace.
 You choose the models, services, and device permissions it can use.
@@ -29,7 +29,7 @@ Agents area and Voice hub. This guide uses the neutral words **assistant**,
 
 ## What You Can Do Now
 
-| Goal | What PersonalJarvis provides |
+| Goal | What NEXUS provides |
 |---|---|
 | Talk or type | Saved chats, Pipeline or Realtime voice conversations, and push-to-talk from the current conversation. |
 | Dictate into another app | Local or hosted speech recognition, a personal dictionary, optional wording cleanup, and recent dictation history. |
@@ -46,7 +46,7 @@ unless you choose it.
 
 ## Choose Local, Self-Hosted, or Cloud
 
-PersonalJarvis does not make one provider load-bearing. You choose providers
+NEXUS does not make one provider load-bearing. You choose providers
 for different jobs such as Brain reasoning, speech input, speech output,
 Realtime voice, tool use, Agents, and knowledge processing.
 

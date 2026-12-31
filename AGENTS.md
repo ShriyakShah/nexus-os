@@ -1,4 +1,4 @@
-﻿# PersonalJarvis agent rules
+﻿# NEXUS agent rules
 
 The binding rules for every coding agent in this repo: Claude Code, Codex,
 Gemini CLI, whichever. Write everything here so it addresses ANY agent.
