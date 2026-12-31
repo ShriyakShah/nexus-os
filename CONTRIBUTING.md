@@ -190,3 +190,27 @@ in [Discord](https://discord.gg/x7USduHxbc) or
 [Discussions](https://github.com/PersonalJarvis/PersonalJarvis/discussions).
 
 
+# NEXUS — Proprietary Free-Use License
+
+Copyright © 2026 NEXUS. All rights reserved.
+
+NEXUS is provided free of charge for personal and internal use, subject to the terms below.
+
+**You are permitted to:**
+- Download and install NEXUS.
+- Run and use NEXUS for personal purposes.
+- Use NEXUS without paying a license fee.
+
+**You are not permitted to:**
+- Redistribute, sublicense, sell, or commercially distribute NEXUS without prior written permission.
+- Modify, adapt, or publish derivative versions without prior written permission.
+- Claim ownership or authorship of the original NEXUS software.
+- Remove copyright notices or proprietary attribution.
+
+The source code is provided for inspection and personal-use purposes only. No ownership rights are transferred.
+
+All rights not expressly granted are reserved by the copyright holder.
+
+For commercial licensing, redistribution permissions, or other authorization, contact the NEXUS copyright holder.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, TO THE EXTENT PERMITTED BY APPLICABLE LAW.
