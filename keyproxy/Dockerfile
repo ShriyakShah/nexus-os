@@ -3,7 +3,7 @@
 # keyproxy — a small vendor-aware LLM key reverse proxy.
 # Single-stage slim image: no compiler toolchain is needed (pure-Python deps).
 
-FROM python:3.11-slim@sha256:a2bc8c35469b6fe37735f7c4dae39049470b2ce068e73f799c02452de31d24c6
+FROM python:3.15-slim@sha256:0f67aa500f18586fe4e9bb124c4431661e28e5254fddab76027fc8b8fc751b8a
 
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
